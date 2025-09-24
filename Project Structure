@@ -1,0 +1,22 @@
+ai-cycle-agent/
+├── README.md
+├── package.json
+├── .env.example
+├── prisma/
+│ └── schema.prisma
+├── src/
+│ ├── server/
+│ │ ├── index.js # Express server entry
+│ │ ├── services/
+│ │ │ ├── cycle.js # cycle calculation logic
+│ │ │ ├── notify.js # email/push notifications
+│ │ │ └── openai.js # GPT integration
+│ │ └── db.js # DB client (pg/prisma)
+│ ├── pages/
+│ │ ├── index.js # Home page (Next.js)
+│ │ └── logs.js # Log appetite/energy page
+│ └── components/
+│ ├── Layout.js
+│ └── LogForm.js
+└── tests/
+└── cycle.test.js
